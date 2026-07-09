@@ -52,5 +52,3 @@ People keep the judgment calls. Software takes the repetition.
 **Portfolio:** https://aceliora.com
 **LinkedIn:** https://www.linkedin.com/in/aceymagallanes
 **Email:** aceymagallanes624@gmail.com
-**Email:** aceymagallanes624@gmail.com
-
